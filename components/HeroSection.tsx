@@ -152,7 +152,7 @@ export default function Hero() {
                 style={{
                   position: "relative",
                   transformStyle: "preserve-3d",
-                  animation: "cardFlip 10s ease-in-out infinite",
+                  animation: "cardFlip 3s ease-in-out infinite",
                   borderRadius: "1.5rem",
                 }}
               >
