@@ -68,15 +68,6 @@ export default function Navbar() {
 
           {/* Right controls */}
           <div className="flex items-center gap-2">
-            {/* Hire Me */}
-            <a
-              href="mailto:amritakumari24@navgurukul.org"
-              id="nav-hire-btn"
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-600 hover:bg-violet-500 text-white text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-violet-900/30"
-            >
-              Hire Me
-            </a>
-
             {/* Mobile hamburger */}
             <button
               id="nav-menu-toggle"
@@ -109,12 +100,6 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="mailto:amritakumari24@navgurukul.org"
-              className="block mt-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-center bg-violet-600 hover:bg-violet-500 text-white transition-all"
-            >
-              Hire Me
-            </a>
           </div>
         </div>
       )}
