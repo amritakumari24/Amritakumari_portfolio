@@ -9,6 +9,7 @@ import Projects from "@/components/Projects";
 import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Snowfall from "@/components/Snowfall";
 
 export default function Home() {
   // Scroll reveal — attach IntersectionObserver after mount
@@ -32,7 +33,20 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-zinc-950 overflow-x-hidden">
+    <main className="min-h-screen overflow-x-hidden" style={{ backgroundColor: "var(--bg)" }}>
+      <Snowfall
+        color="#ffffff"
+        snowflakeCount={200}
+        style={{
+          position: "fixed",
+          width: "100vw",
+          height: "100vh",
+          top: 0,
+          left: 0,
+          pointerEvents: "none",
+          zIndex: 9999,
+        }}
+      />
       <Navbar />
 
       {/* ── 1. Hero ── */}
